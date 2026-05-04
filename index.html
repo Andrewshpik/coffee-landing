@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Зерно — кофейня в центре города</title>
+<meta name="description" content="Свежеобжаренный кофе, домашняя выпечка и уютная атмосфера. Кофейня Зерно на Тверской.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#" class="logo">
+      <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="9" ry="13" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M 16 4 Q 12 16 16 28" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span>Зерно</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#gallery">Атмосфера</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <p class="hero-eyebrow">кофейня с 2018 года</p>
+    <h1>Кофе, который<br>стоит того,<br>чтобы остановиться</h1>
+    <p class="hero-sub">Свежая обжарка каждую неделю, домашняя выпечка с утра и тихий зал, где можно никуда не спешить.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-primary">Посмотреть меню</a>
+      <a href="#contact" class="btn btn-ghost">Как нас найти →</a>
+    </div>
+    <div class="hero-meta">
+      <div><span class="meta-num">8 лет</span><span class="meta-label">варим кофе</span></div>
+      <div><span class="meta-num">12</span><span class="meta-label">сортов на бар-меню</span></div>
+      <div><span class="meta-num">с 8:00</span><span class="meta-label">каждый день</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about reveal">
+  <div class="container about-grid">
+    <div class="about-text">
+      <p class="section-eyebrow">о кофейне</p>
+      <h2>Не сеть. Не франшиза.<br>Просто хорошее место.</h2>
+      <p>Мы открылись в 2018-м, когда поняли, что в районе негде выпить нормальный кофе и спокойно поработать пару часов. С тех пор почти ничего не поменялось — мы по-прежнему обжариваем зерно в Подмосковье, печём круассаны на месте и знаем большинство гостей по именам.</p>
+      <p>У нас нет «акции на латте» и пуш-уведомлений. Зато есть бариста с 6-летним стажем, спешелти-зерно и кресло у окна, которое ждёт именно вас.</p>
+    </div>
+
+    <div class="about-features">
+      <div class="feature">
+        <div class="feature-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 12c0-2 2-4 5-4h10c3 0 5 2 5 4v6a8 8 0 01-8 8h-4a8 8 0 01-8-8v-6z"/>
+            <path d="M26 13h2a3 3 0 010 6h-2"/>
+            <path d="M11 4c-1 1-1 2 0 3M16 4c-1 1-1 2 0 3M21 4c-1 1-1 2 0 3"/>
+          </svg>
+        </div>
+        <h3>Свежая обжарка</h3>
+        <p>Партии не старше 14 дней. Любой пакет на полке — обжарен на этой или прошлой неделе.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 22l4-12c.5-1.5 2-2.5 3.5-2.5h7c1.5 0 3 1 3.5 2.5l4 12"/>
+            <path d="M5 22h22"/>
+            <path d="M11 14l2 2 3-3 3 4 2-2"/>
+          </svg>
+        </div>
+        <h3>Домашняя выпечка</h3>
+        <p>Круассаны, синнабоны, чизкейки. Печём с 6 утра, чтобы к открытию всё было ещё тёплым.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 4v6"/>
+            <circle cx="16" cy="18" r="10"/>
+            <path d="M16 12v6l4 3"/>
+          </svg>
+        </div>
+        <h3>Тихий зал</h3>
+        <p>Без громкой музыки и фоновых звонков. Розетки у каждого стола, Wi-Fi не падает.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu reveal">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">меню</p>
+      <h2>То, ради чего возвращаются</h2>
+      <p class="section-lead">Полное меню — в кофейне или в Telegram-канале. Здесь — то, что заказывают чаще всего.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-cat="coffee">Кофе</button>
+      <button class="menu-tab" data-cat="bakery">Выпечка</button>
+      <button class="menu-tab" data-cat="breakfast">Завтраки</button>
+    </div>
+
+    <div class="menu-grid" data-cat-active="coffee">
+      <!-- coffee -->
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Эспрессо</span><span class="menu-dots"></span><span class="menu-price">160 ₽</span></div>
+        <p class="menu-desc">Двойной шот на спешелти-зерне Эфиопия, нота ягод и какао.</p>
+      </div>
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Капучино</span><span class="menu-dots"></span><span class="menu-price">240 ₽</span></div>
+        <p class="menu-desc">Эспрессо и плотная молочная пена на цельном молоке. Можно овсяное.</p>
+      </div>
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Раф ванильный</span><span class="menu-dots"></span><span class="menu-price">280 ₽</span></div>
+        <p class="menu-desc">На сливках с натуральной ванилью. Сладкий, но без сахара.</p>
+      </div>
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Флэт уайт</span><span class="menu-dots"></span><span class="menu-price">260 ₽</span></div>
+        <p class="menu-desc">Двойной эспрессо и тонкий слой бархатной пены.</p>
+      </div>
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Фильтр</span><span class="menu-dots"></span><span class="menu-price">220 ₽</span></div>
+        <p class="menu-desc">Альтернативное заваривание на V60. Сорт меняется каждую неделю.</p>
+      </div>
+      <div class="menu-item" data-cat="coffee">
+        <div class="menu-row"><span class="menu-name">Какао на цельном молоке</span><span class="menu-dots"></span><span class="menu-price">280 ₽</span></div>
+        <p class="menu-desc">Бельгийский шоколад, маршмеллоу сверху по желанию.</p>
+      </div>
+
+      <!-- bakery -->
+      <div class="menu-item" data-cat="bakery" hidden>
+        <div class="menu-row"><span class="menu-name">Круассан классический</span><span class="menu-dots"></span><span class="menu-price">180 ₽</span></div>
+        <p class="menu-desc">Слоёное тесто на сливочном масле. 36 слоёв.</p>
+      </div>
+      <div class="menu-item" data-cat="bakery" hidden>
+        <div class="menu-row"><span class="menu-name">Круассан с миндалём</span><span class="menu-dots"></span><span class="menu-price">240 ₽</span></div>
+        <p class="menu-desc">С франжипаном и хлопьями миндаля сверху.</p>
+      </div>
+      <div class="menu-item" data-cat="bakery" hidden>
+        <div class="menu-row"><span class="menu-name">Синнабон</span><span class="menu-dots"></span><span class="menu-price">260 ₽</span></div>
+        <p class="menu-desc">Тёплая булочка с корицей и сливочной глазурью.</p>
+      </div>
+      <div class="menu-item" data-cat="bakery" hidden>
+        <div class="menu-row"><span class="menu-name">Чизкейк нью-йорк</span><span class="menu-dots"></span><span class="menu-price">320 ₽</span></div>
+        <p class="menu-desc">Плотный, не приторный. С песочной основой.</p>
+      </div>
+      <div class="menu-item" data-cat="bakery" hidden>
+        <div class="menu-row"><span class="menu-name">Морковный торт</span><span class="menu-dots"></span><span class="menu-price">340 ₽</span></div>
+        <p class="menu-desc">С грецким орехом и крем-чизом. Без излишней сладости.</p>
+      </div>
+
+      <!-- breakfast -->
+      <div class="menu-item" data-cat="breakfast" hidden>
+        <div class="menu-row"><span class="menu-name">Авокадо-тост</span><span class="menu-dots"></span><span class="menu-price">390 ₽</span></div>
+        <p class="menu-desc">Бородинский хлеб, авокадо, яйцо-пашот, чили-флейкс.</p>
+      </div>
+      <div class="menu-item" data-cat="breakfast" hidden>
+        <div class="menu-row"><span class="menu-name">Сырники со сметаной</span><span class="menu-dots"></span><span class="menu-price">360 ₽</span></div>
+        <p class="menu-desc">5 штук, с малиновым соусом и сметаной 20%.</p>
+      </div>
+      <div class="menu-item" data-cat="breakfast" hidden>
+        <div class="menu-row"><span class="menu-name">Гранола с йогуртом</span><span class="menu-dots"></span><span class="menu-price">320 ₽</span></div>
+        <p class="menu-desc">Своя гранола, греческий йогурт, сезонные ягоды.</p>
+      </div>
+      <div class="menu-item" data-cat="breakfast" hidden>
+        <div class="menu-row"><span class="menu-name">Скрэмбл с лососем</span><span class="menu-dots"></span><span class="menu-price">490 ₽</span></div>
+        <p class="menu-desc">Три яйца, сливочное масло, малосольный лосось, тост.</p>
+      </div>
+      <div class="menu-item" data-cat="breakfast" hidden>
+        <div class="menu-row"><span class="menu-name">Овсяная каша</span><span class="menu-dots"></span><span class="menu-price">280 ₽</span></div>
+        <p class="menu-desc">На молоке или воде, с грушей и карамелью.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery reveal">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">атмосфера</p>
+      <h2>Немного о том, как у нас</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="g-item g-1"><div class="g-img" data-img="coffee-cup"></div></figure>
+      <figure class="g-item g-2"><div class="g-img" data-img="latte-art"></div></figure>
+      <figure class="g-item g-3"><div class="g-img" data-img="beans"></div></figure>
+      <figure class="g-item g-4"><div class="g-img" data-img="interior"></div></figure>
+      <figure class="g-item g-5"><div class="g-img" data-img="croissant"></div></figure>
+      <figure class="g-item g-6"><div class="g-img" data-img="barista"></div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews reveal">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">говорят гости</p>
+      <h2>4.9 на Яндекс.Картах</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>Захожу сюда каждое утро по дороге на работу. Ребята помнят мой заказ, кофе всегда отличный. Лучшее место в районе.</p>
+        <footer><strong>Мария К.</strong><span>постоянный гость</span></footer>
+      </article>
+
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>Удивительно тихо для центра. Можно спокойно поработать с ноутбуком — и розеток хватает. Капучино реально один из лучших, что я пробовал в Москве.</p>
+        <footer><strong>Дмитрий Л.</strong><span>фрилансер</span></footer>
+      </article>
+
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>Маленькое уютное место, не похожее на сетевые. Круассаны как в Париже, обжарка чувствуется. Очень советую V60 на эфиопии.</p>
+        <footer><strong>Анна П.</strong><span>в первый раз</span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact reveal">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="section-eyebrow">контакты</p>
+      <h2>Заходите в гости</h2>
+
+      <ul class="contact-list">
+        <li>
+          <span class="ci-label">Адрес</span>
+          <span class="ci-value">Москва, Тверская, 12, стр. 1</span>
+        </li>
+        <li>
+          <span class="ci-label">Часы работы</span>
+          <span class="ci-value">пн–пт 8:00–22:00<br>сб–вс 9:00–23:00</span>
+        </li>
+        <li>
+          <span class="ci-label">Телефон</span>
+          <a class="ci-value" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </li>
+        <li>
+          <span class="ci-label">Telegram</span>
+          <a class="ci-value" href="https://t.me/zerno_coffee" target="_blank" rel="noopener">@zerno_coffee</a>
+        </li>
+      </ul>
+
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="https://yandex.ru/maps/?text=Москва+Тверская+12" target="_blank" rel="noopener">Построить маршрут</a>
+        <a class="btn btn-ghost" href="tel:+74951234567">Позвонить</a>
+      </div>
+    </div>
+
+    <div class="contact-map" aria-label="Карта расположения">
+      <div class="map-stub">
+        <div class="map-pin">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <p>Тверская, 12</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-row">
+    <div class="footer-brand">
+      <span class="logo-text">Зерно</span>
+      <p>Кофейня с 2018 года. Москва.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <p class="footer-copy">© 2026 Зерно. Все права защищены.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
